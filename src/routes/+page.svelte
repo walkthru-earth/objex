@@ -130,7 +130,7 @@ async function probeUrlForZarr(url: string) {
 }
 
 const EXAMPLE_URL =
-	'https://s3.us-west-2.amazonaws.com/us-west-2.opendata.source.coop/walkthru-earth/opensensor-space/share/suitability_analysis_of_aq.parquet';
+	'https://s3.us-west-2.amazonaws.com/us-west-2.opendata.source.coop/walkthru-earth/opensensor-space-dev/archive/share/suitability_analysis_of_aq.parquet';
 
 function handleTryExample(e: MouseEvent) {
 	e.preventDefault();
